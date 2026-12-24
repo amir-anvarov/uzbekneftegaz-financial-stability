@@ -1,0 +1,25 @@
+year,side,item,share_pct_of_balance
+2021,Assets,Long-term assets,90.1
+2022,Assets,Long-term assets,89.4
+2023,Assets,Long-term assets,75.6
+2024,Assets,Long-term assets,92.1
+2021,Assets,Current assets,9.9
+2022,Assets,Current assets,10.6
+2023,Assets,Current assets,20.8
+2024,Assets,Current assets,7.8
+2021,Assets,Assets held for sale,0
+2022,Assets,Assets held for sale,0
+2023,Assets,Assets held for sale,3.6
+2024,Assets,Assets held for sale,0.1
+2021,Liabilities,Equity,50.9
+2022,Liabilities,Equity,49.9
+2023,Liabilities,Equity,44.5
+2024,Liabilities,Equity,48.8
+2021,Liabilities,Long-term liabilities,34.8
+2022,Liabilities,Long-term liabilities,34.8
+2023,Liabilities,Long-term liabilities,35.5
+2024,Liabilities,Long-term liabilities,32.8
+2021,Liabilities,Current liabilities,14.3
+2022,Liabilities,Current liabilities,15.2
+2023,Liabilities,Current liabilities,20.0
+2024,Liabilities,Current liabilities,18.4

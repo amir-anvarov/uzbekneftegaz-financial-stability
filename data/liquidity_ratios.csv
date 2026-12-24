@@ -1,0 +1,13 @@
+year,ratio,value,norm_lower_bound,norm_range,meets_norm
+2021,Current ratio,0.7,1.0,1-2,0
+2022,Current ratio,0.61,1.0,1-2,0
+2023,Current ratio,1.05,1.0,1-2,1
+2024,Current ratio,0.42,1.0,1-2,0
+2021,Quick ratio,0.42,0.8,0.8-1,0
+2022,Quick ratio,0.42,0.8,0.8-1,0
+2023,Quick ratio,0.58,0.8,0.8-1,0
+2024,Quick ratio,0.26,0.8,0.8-1,0
+2021,Absolute ratio,0.15,0.1,0.1-0.4,1
+2022,Absolute ratio,0.15,0.1,0.1-0.4,1
+2023,Absolute ratio,0.07,0.1,0.1-0.4,0
+2024,Absolute ratio,0.09,0.1,0.1-0.4,0
