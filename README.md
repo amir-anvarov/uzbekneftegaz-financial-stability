@@ -27,38 +27,70 @@ Uzbekneftegaz JSC.
 financial condition, 2021–2024; (3) key influencing factors; (4) practical
 recommendations based on the findings.
 
+## Methodology
+
+The thesis combines three complementary approaches:
+
+- **Absolute indicators** — own working capital and own/long-term/short-term
+  funding sources versus inventories, summarised by the three-component
+  stability type S (Uzbekneftegaz is mainly S(0;0;1), unstable; temporarily
+  S(0;1;1) in 2023).
+- **Relative indicators** — autonomy (norm >0.50), financial leverage
+  (<0.70), manoeuvrability, liquidity ratios (current 1–2, quick 0.8–1,
+  absolute 0.1–0.4) and the A1–A4 / P1–P4 balance-liquidity grouping.
+- **Integral assessment** — Altman's five-factor model: K1 net working
+  capital/assets, K2 net profit/assets, K3 profit before tax/assets,
+  K4 equity/liabilities, K5 revenue/assets. Z < 1.23 is the crisis zone,
+  1.23–2.90 the grey zone, Z >= 2.90 the stable zone.
+
+Calculations are based on Uzbekneftegaz consolidated financial statements
+for 2021–2024.
+
 ## Key findings
 
-- Total revenue grew from 20,716 to 28,321 bln UZS (+36.7%); refined oil &
-  gas products remain the largest segment, gas sales recovered in 2024 after
-  a dip in 2022.
-- Liquidity is insufficient and worsening: current ratio 0.42 in 2024 vs 0.70
-  in 2021 (norm 1–2), quick ratio 0.26 vs 0.42 (norm 0.8–1), absolute ratio
-  0.09 vs 0.15 (norm 0.1–0.4). The balance sheet does not meet
-  absolute-liquidity conditions in any year.
-- The Altman Z-score stays in the range 0.90–0.99, below the 1.23 critical
-  level — the "crisis (unstable)" zone with a high probability of financial
-  distress.
-- Assets are dominated by long-term investments (92.1% of the balance in
-  2024); non-current assets grew 101,125 → 125,860 bln UZS (+24.5%).
-- Equity finances 48.8% of the balance in 2024; autonomy fell 0.51 → 0.49
-  and financial leverage rose 0.96 → 1.05. Current liabilities grew +57.2%.
-- Own funds grew 57,191 → 66,677 bln UZS (+16.6%), yet the
-  own-working-capital deficit deepened from −43,934 to −59,183 bln UZS.
-- Overall: an imbalanced asset/liability structure, low liquidity and high
-  dependence on borrowed financing.
+- Four industry factors drive the results: regulated gas tariffs alongside
+  market-priced refined products; a currency mismatch (mostly
+  foreign-currency debt vs mainly som revenue — 93.1% domestic in 2024, net
+  USD exposure −54,805 bln UZS); high capital intensity; and 99.9% state
+  ownership, which both supports (976 bln UZS recapitalisation in Aug 2024)
+  and constrains the company.
+- Total revenue grew 20,716 → 28,321 bln UZS (+36.7%), led by refined oil &
+  gas products (share 46.4% → 53.5%, +57.5%); gas sales were volatile under
+  tariff regulation (8,130 → 9,587, related-party share 29% → 20%), while
+  gas transportation collapsed 329 → 85 bln UZS (−74.2%).
+- Non-current assets grew 101,125 → 125,860 bln UZS (+24.5%), mainly
+  investments in joint ventures/associates (21,148 → 46,657, 34.1% of the
+  balance in 2024); cash fell 2,217 → 1,283 bln UZS.
+- Debt shifted to the short term: loans due within one year rose from 16.2%
+  to 32.8% of loans, loans over five years fell from 46.8% to 3.5%; current
+  liabilities grew +57.2%. Sub-investment ratings (Fitch BB−, S&P B+) raise
+  refinancing cost.
+- Own working capital stayed deeply negative (−43,934 → −59,183 bln UZS)
+  because non-current assets grew faster than equity (57,191 → 66,677);
+  autonomy fell 0.51 → 0.488 (below the 0.50 norm) and leverage rose
+  0.96 → 1.05.
+- Liquidity weakened by 2024 (current 0.42, quick 0.26, absolute 0.09); no
+  absolute-liquidity condition held in any year. The 2023 improvement was
+  temporary (related-party loans, indemnification asset, held-for-sale
+  assets). Receivables quality limits cash: 725 bln UZS was overdue over
+  90 days in 2024.
+- Altman Z was 0.85 (2021), 0.73 (2022), 0.60 (2023) and 0.73 (2024) —
+  always in the crisis zone below 1.23, dragged down by negative net
+  working capital (K1) and weak asset profitability (K2, K3).
 
 ## Proposed measures
 
 | Measure | Volume | Expected effect |
 |---|---|---|
 | Receivables factoring (via NBU, 90% advance, 6.3% commission) | 1,604 bln UZS | Net inflow 1,502.9 bln UZS; fewer cash gaps |
-| Loan prolongation (1–2 yr → 3–5 yrs, 9% p.a.) | 7,794 bln UZS | Short-term share 33% → 26%; interest saving ≈466 bln UZS |
+| Loan prolongation (1–2 yr → 3–5 yrs, 5.98% p.a.) | 7,794 bln UZS | Keeps cash in turnover, avoids 2025–2026 maturity cliff; annual interest ≈466 bln UZS |
 | Recapitalisation (additional state contribution) | 2,000 bln UZS | Equity 66,677 → 68,677; autonomy ≈0.50; leverage ≈1.02 |
 
-Modelled combined effect: absolute liquidity 0.09 → 0.33, quick liquidity
-0.26 → 0.48, current liquidity 0.42 → 0.73, autonomy 0.49 → 0.50,
-financial leverage 1.05 → 1.02.
+Modelled combined effect: absolute liquidity 0.09 → 0.23 (enters the norm),
+quick liquidity 0.26 → 0.39, current liquidity 0.42 → 0.66, autonomy
+0.488 → 0.503, financial leverage 1.05 → 1.02. The stability type remains
+S(0;0;1) and own working capital stays negative (−57,183 bln UZS): the
+measures reduce financial tension rather than fully restoring stability.
 
 ## Repository structure
 
@@ -97,7 +129,8 @@ saves charts to `figures/`:
 
 ## Data note
 
-Data were transcribed from the thesis defence slides, which are based on
-public financial reports of Uzbekneftegaz JSC for 2021–2024. Values are in
+Data and causal explanations are taken from the full thesis text
+(60 pages, 27 tables), based on Uzbekneftegaz JSC consolidated financial
+statements for 2021–2024. Values are in
 billion Uzbek som (bln UZS) unless stated otherwise. Segment revenues may
 not sum exactly to reported totals due to rounding in the source slides.
