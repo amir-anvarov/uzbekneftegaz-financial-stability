@@ -3,7 +3,7 @@
 **Analysis and Assessment of the Financial Stability of an Oil and Gas Enterprise**
 Bachelor's thesis — case study of Uzbekneftegaz JSC
 
-- **Author:** Amir Anvarov (group UEE-22-07)
+- **Author:** Amir Anvarov
 - **University:** Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin, Tashkent
 - **Supervisor:** Assoc. Prof. Olga E. Otto
 - **Year:** 2026
